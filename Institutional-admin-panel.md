@@ -1,0 +1,2 @@
+The «Institute Admin» account is responsible for the general settings of the PROACT 2.0 platform in the Research Institute and for the activation of each study where the users will be included, starting from the «Medical Team Admin".
+Depending on the Medical Team requirements, the system allows customizing the functions of the Mobile App for each "Study", such as enabling/disabling the messaging functions, activating/deactivating the Analyst Console, etc.
